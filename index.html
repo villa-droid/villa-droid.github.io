@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Infinity Web</title>
+<meta name="claude:search" content="Infinity Web का एक पेज वाली हिंदी वेबसाइट, जो trading और candlestick patterns सीखने की शुरुआती जानकारी देती है। A mobile trading education page.">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1d18;--ink:#f8f4e6;--soft:#c4cfc4;--brand:#f0b93a;--on:#1a1200;--line:#294a3f;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:18px/1.7 Mukta,sans-serif}
+main{max-width:40rem;margin:auto;padding:1.5rem}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:var(--brand)}
+.mark{display:block;width:100%;margin:2.5rem 0 1rem;fill:none;stroke-linecap:round}
+h1{font-size:2.6rem;line-height:1.25;font-weight:800}
+h2{font-size:1.6rem;margin:3rem 0 .5rem}
+p{color:var(--soft)}
+a.btn{display:block;text-align:center;background:var(--brand);color:var(--on);padding:.8rem;border-radius:3rem;text-decoration:none;font-weight:700;margin-top:1.5rem}
+li{padding:1rem 0;border-bottom:1px solid var(--line)}
+ul,ol{padding:0;list-style:none}
+ol{list-style:decimal;padding-left:1.4rem}
+.pat{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin:1rem 0}
+.pat figure{margin:0;font-size:.9rem;line-height:1.5}
+.pat svg{width:100%;border:1px solid var(--line);border-radius:.5rem;padding:.4rem}
+details{border-bottom:1px solid var(--line);padding:.8rem 0}
+summary{cursor:pointer;font-weight:700}
+#win{width:100%;height:100%;max-width:100%;max-height:100%;border:0;padding:calc(1.5rem + env(safe-area-inset-top,0px)) 1.5rem calc(1.5rem + env(safe-area-inset-bottom,0px));background:#14213d;color:var(--ink)}
+#win h2{margin-top:1.5rem}
+#win[open]{animation:pop .4s ease-out}
+@keyframes pop{from{transform:translateX(100%)}to{transform:none}}
+@media(prefers-reduced-motion:reduce){#win[open]{animation:none}}
+#x{font:700 1rem Mukta,sans-serif;background:var(--brand);color:var(--on);border:0;border-radius:2rem;padding:.6rem 1.2rem}
+.les{display:block;width:100%;margin:.8rem 0}
+footer{margin-top:3rem;font-size:.9rem;color:var(--soft)}
+body{background:radial-gradient(circle at 50% 0,#1d4a3b,var(--bg) 32rem) var(--bg)}
+h1{text-align:center;background:linear-gradient(#fff3c4,#eeb02e);-webkit-background-clip:text;background-clip:text;color:transparent}
+h1+p{text-align:center}
+.logo{justify-content:center}
+a.btn{background:linear-gradient(135deg,#ffe08a,#e5a01f);box-shadow:0 8px 24px #e5a01f55}
+main h2{border-left:5px solid var(--brand);padding-left:.7rem}
+.pat figure{background:#ffffff0d;border:1px solid var(--line);border-radius:1rem;padding:.6rem;text-align:center}
+.pat svg{border:0;background:#0006}
+details{background:#ffffff0d;border:1px solid var(--line);border-radius:1rem;padding:1rem;margin:.7rem 0}
+summary{list-style:none;display:flex;justify-content:space-between;gap:.5rem}
+summary::after{content:"›";color:var(--brand);font-size:1.5rem;line-height:1}
+summary::-webkit-details-marker{display:none}
+ol li{border:0;padding:.4rem 0}
+footer{text-align:center;border-top:1px solid var(--line);padding-top:1rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:2;display:flex;justify-content:space-around;margin-top:.8rem;padding:.6rem;background:#0b1d18ee;border:1px solid var(--line);border-radius:2rem}
+nav a{color:var(--ink);text-decoration:none;font-weight:700;font-size:.95rem}
+h2{scroll-margin-top:4rem}
+h3{font-size:1.05rem;margin-top:1.2rem}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body>
+<main>
+<div class="logo"><svg width="52" height="30" viewBox="0 0 120 70" aria-hidden="true"><defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#b77a12"/><stop offset=".5" stop-color="#ffd65a"/><stop offset="1" stop-color="#a96b0c"/></linearGradient></defs><path d="M60 35C44 8 8 8 8 35s36 27 52 0 52-27 52 0-36 27-52 0Z" fill="none" stroke="url(#g)" stroke-width="13" stroke-linejoin="round"/></svg>Infinity Web</div>
+<nav><a href="#learn">Lessons</a><a href="#contact">Contact</a></nav>
+<svg class="mark" viewBox="0 0 300 150" aria-hidden="true"><defs><linearGradient id="h" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="130"><stop offset="0" stop-color="#ffe9a0"/><stop offset=".45" stop-color="#e8ac2c"/><stop offset="1" stop-color="#9a5f08"/></linearGradient><path id="p" d="M150 70C110 0 20 10 20 70s90 70 130 0 130-60 130 0-90 70-130 0Z"/></defs><use href="#p" y="9" stroke="#6b4105" stroke-width="24"/><use href="#p" y="5" stroke="#8a5708" stroke-width="23"/><use href="#p" stroke="url(#h)" stroke-width="22"/><use href="#p" y="-4" stroke="#fff6cf" stroke-width="4" opacity=".8"/></svg>
+<h1>FX BROTHERS LIVE TRADING</h1>
+<p>Chart, candlestick pattern aur risk ko bilkul shuru se samjho.</p>
+<a class="btn" href="#learn">Seekhna shuru karo</a>
+
+<h2 id="learn">Aap kya seekhoge</h2>
+<p>Kisi bhi lesson par tap karo.</p>
+<details><summary>1. Candlestick क्या है?</summary><svg class="les" viewBox="0 0 200 120" role="img" aria-label="Candlestick"><path stroke="#35c46a" stroke-width="3" d="M90 10V110"/><path fill="#35c46a" d="M75 35h30v50H75z"/><g fill="currentColor" font-size="12"><text x="115" y="16">High</text><text x="115" y="40">Close</text><text x="115" y="88">Open</text><text x="115" y="112">Low</text></g></svg><p>एक candle तय समय के चार भाव दिखाती है: Open (शुरू का), High (सबसे ऊँचा), Low (सबसे नीचा), Close (आखिरी)। Close, Open से ऊपर हो तो candle आम तौर पर हरी होती है, नीचे हो तो लाल। मोटा हिस्सा body और पतली रेखाएँ wick कहलाती हैं।</p></details>
+<details><summary>2. Trend पहचानना</summary><svg class="les" viewBox="0 0 200 120" role="img" aria-label="Uptrend और downtrend"><g fill="none" stroke-width="3"><path stroke="#35c46a" d="M8 95L28 55L42 75L64 30L76 50L92 12"/><path stroke="#f06070" d="M108 12L128 52L142 32L164 77L176 57L192 95"/></g><g fill="currentColor" font-size="12" text-anchor="middle"><text x="50" y="114">Uptrend</text><text x="150" y="114">Downtrend</text></g></svg><p>लगातार ऊँचे High और ऊँचे Low बनें तो uptrend। लगातार नीचे High और Low बनें तो downtrend। दोनों न हों तो बाज़ार sideways है।</p></details>
+<details><summary>3. Support और Resistance</summary><svg class="les" viewBox="0 0 200 120" role="img" aria-label="Support और resistance"><path stroke="currentColor" stroke-dasharray="5" d="M5 30H195M5 90H195"/><path fill="none" stroke="#f0b93a" stroke-width="3" d="M8 75L30 90L58 30L86 90L114 30L142 90L170 30L192 55"/><g fill="currentColor" font-size="12"><text x="5" y="22">Resistance</text><text x="5" y="108">Support</text></g></svg><p>Support वह स्तर है जहाँ गिरता भाव अक्सर रुकता है। Resistance वह स्तर है जहाँ चढ़ता भाव अक्सर रुकता है। ये स्तर टूट भी सकते हैं।</p></details>
+<details><summary>4. Risk और Stop loss</summary><svg class="les" viewBox="0 0 200 120" role="img" aria-label="Stop loss"><path fill="none" stroke="#f0b93a" stroke-width="3" d="M8 80L40 55L65 68L95 40L125 62L155 88L190 108"/><path stroke="currentColor" stroke-dasharray="5" d="M5 40H195"/><path stroke="#f06070" stroke-dasharray="5" d="M5 88H195"/><circle cx="95" cy="40" r="5" fill="#35c46a"/><g fill="currentColor" font-size="12"><text x="5" y="32">Buy price</text><text x="5" y="104">Stop loss</text></g></svg><p>Stop loss वह भाव है जहाँ आप नुकसान सीमित करने के लिए trade बंद करते हैं। तेज़ उतार-चढ़ाव में यह थोड़े अलग भाव पर भी पूरा हो सकता है। पहले paper trading से अभ्यास करें और उधार का पैसा न लगाएँ।</p></details>
+<details><summary>5. Candlestick patterns</summary><div class="pat" id="cs"></div><p>For learning only. Wait for confirmation; any pattern can fail.</p></details>
+<details><summary>6. Chart patterns</summary><div class="pat" id="cp"></div><p>Dashed line = breakout level. Any pattern can fail.</p></details>
+<script>
+(()=>{
+const G='#35c46a',R='#f06070';
+const card=(id,n,t,s)=>document.getElementById(id).insertAdjacentHTML('beforeend',`<figure><svg viewBox="0 0 100 80" role="img" aria-label="${n}">${s}</svg><figcaption><b>${n}</b><br>${t}</figcaption></figure>`);
+// each candle: open, close, high, low (price 0-70)
+[['Hammer','Bullish, after a fall','50 58 60 10'],
+['Hanging Man','Bearish, after a rise','58 50 60 10'],
+['Shooting Star','Bearish, after a rise','20 12 65 10'],
+['Doji','Indecision','35 36 62 10'],
+['Dragonfly Doji','Bullish after a fall','58 59 60 8'],
+['Gravestone Doji','Bearish after a rise','12 13 64 10'],
+['Spinning Top','Indecision','30 40 62 8'],
+['Bullish Engulfing','Bullish reversal','45 30 48 26,25 55 60 22'],
+['Bearish Engulfing','Bearish reversal','30 45 48 26,55 20 60 16'],
+['Morning Star','Bullish reversal','55 22 60 18,14 17 22 8,22 50 54 20'],
+['Evening Star','Bearish reversal','15 48 52 10,54 57 63 50,48 20 52 16'],
+['Three White Soldiers','Bullish','8 26 29 5,22 44 47 20,40 62 65 38'],
+['Three Black Crows','Bearish','62 44 65 41,48 26 50 23,30 8 32 5']
+].forEach(([n,t,c])=>{const a=c.split(',');card('cs',n,t,a.map((k,i)=>{const [o,cl,h,l]=k.split(' ').map(Number),x=50+(i-(a.length-1)/2)*24,f=cl>o?G:R;return `<path stroke="${f}" stroke-width="2" d="M${x} ${75-h}V${75-l}"/><rect fill="${f}" x="${x-8}" y="${75-Math.max(o,cl)}" width="16" height="${Math.max(2,Math.abs(cl-o))}"/>`}).join(''))});
+// name, meaning, price line, dashed guide lines
+[['Double Top','Bearish reversal','5,5 25,65 45,30 65,65 80,30 95,5','M5 50H95'],
+['Double Bottom','Bullish reversal','5,75 25,15 45,50 65,15 80,50 95,75','M5 30H95'],
+['Head & Shoulders','Bearish reversal','5,8 18,48 30,28 48,72 66,28 78,48 95,8','M5 52H95'],
+['Inverse H & S','Bullish reversal','5,72 18,32 30,52 48,8 66,52 78,32 95,72','M5 28H95'],
+['Rising Wedge','Bearish','5,10 20,45 30,30 45,55 55,45 68,63 76,57 95,15','M12 57L85 12M18 36L80 9'],
+['Falling Wedge','Bullish','5,70 20,35 30,50 45,25 55,35 68,17 76,23 95,65','M12 23L85 68M18 44L80 71'],
+['Bull Flag','Bullish continuation','5,5 25,60 38,45 48,55 60,38 70,48 78,32 95,75','M22 18L85 44M25 33L85 58'],
+['Bear Flag','Bearish continuation','5,75 25,20 38,35 48,25 60,42 70,32 78,48 95,5','M22 62L85 36M25 47L85 22'],
+['Bull Pennant','Bullish continuation','5,5 25,65 38,35 50,57 62,42 72,52 95,75','M22 14L85 32M30 47L85 30'],
+['Bear Pennant','Bearish continuation','5,75 25,15 38,45 50,23 62,38 72,28 95,5','M22 66L85 48M30 33L85 50'],
+['Bull Rectangle','Bullish continuation','5,5 22,55 34,30 46,55 58,30 70,55 80,30 95,75','M18 25H85M18 50H85'],
+['Bear Rectangle','Bearish continuation','5,75 22,25 34,50 46,25 58,50 70,25 80,50 95,5','M18 55H85M18 30H85'],
+['Ascending Triangle','Usually bullish','5,10 22,60 34,25 48,60 60,40 72,60 80,50 95,75','M15 20H85M25 64L85 23'],
+['Descending Triangle','Usually bearish','5,70 22,20 34,55 48,20 60,40 72,20 80,30 95,5','M15 60H85M25 16L85 57'],
+['Symmetrical Triangle','Either direction','5,8 20,65 34,18 48,56 60,28 72,48 95,70','M15 11L85 37M15 68L85 39']
+].forEach(([n,t,p,d])=>{
+// turn the price line into candles
+const v=p.split(' ').map(q=>q.split(',').map(Number));let s='';
+v.slice(1).forEach(([x2,y2],i)=>{const [x1,y1]=v[i],m=Math.max(1,Math.round((x2-x1)/4)),w=(x2-x1)/m;
+for(let k=0;k<m;k++){const o=y1+(y2-y1)*k/m,c=y1+(y2-y1)*(k+1)/m,x=x1+w*(k+.5),f=c>o?G:R;
+s+=`<path stroke="${f}" d="M${x} ${80-Math.max(o,c)-3}V${80-Math.min(o,c)+3}"/><rect fill="${f}" x="${x-w*.35}" y="${80-Math.max(o,c)}" width="${w*.7}" height="${Math.max(1.5,Math.abs(c-o))}"/>`}});
+card('cp',n,t,s+`<path stroke="#f0b93a" stroke-width="1.5" stroke-dasharray="4" fill="none" d="${d}"/>`)});
+})();
+</script>
+
+<h2>Trading patterns</h2>
+<div class="pat">
+<figure><svg viewBox="0 0 100 80" role="img" aria-label="Hammer"><path stroke="#149954" stroke-width="3" d="M50 12V72"/><path fill="#149954" d="M38 16h24v18H38z"/></svg><figcaption><b>Hammer</b><br>Possible sign of an upward reversal after a fall</figcaption></figure>
+<figure><svg viewBox="0 0 100 80" role="img" aria-label="Bullish Engulfing"><path stroke="#d63a4a" stroke-width="3" d="M33 18V62"/><path fill="#d63a4a" d="M24 28h18v24H24z"/><path stroke="#149954" stroke-width="3" d="M66 8V74"/><path fill="#149954" d="M55 18h22v46H55z"/></svg><figcaption><b>Bullish Engulfing</b><br>Possible sign of strong buying</figcaption></figure>
+<figure><svg viewBox="0 0 100 80" role="img" aria-label="Doji"><path stroke="currentColor" stroke-width="4" d="M50 10V70M32 40H68"/></svg><figcaption><b>Doji</b><br>Indecision in the market</figcaption></figure>
+<figure><svg viewBox="0 0 100 80" role="img" aria-label="Double Bottom"><path fill="none" stroke="#149954" stroke-width="4" d="M5 10L28 65L50 32L72 65L95 8"/><path stroke="currentColor" stroke-dasharray="4" d="M5 32H95"/></svg><figcaption><b>Double Bottom</b><br>Possible bullish sign if price breaks the middle line</figcaption></figure>
+</div>
+<p>For learning only, not investment advice. Any pattern can fail.</p>
+
+<h2>Shuruaat kaise karein</h2>
+<ol>
+<li>Pehle candlestick ke basics seekho.</li>
+<li>Bina asli paise ke paper trading se practice karo.</li>
+<li>Har trade likho aur apni galtiyan samjho.</li>
+</ol>
+
+<h2>Free PDF</h2>
+<p>Chart aur candlestick patterns, ek hi PDF mein.</p>
+<a class="btn" id="dl" download="chart-patterns.pdf" href="data:application/pdf;base64,JVBERi0xLjQKJZOMi54gUmVwb3J0TGFiIEdlbmVyYXRlZCBQREYgZG9jdW1lbnQgKG9wZW5zb3VyY2UpCjEgMCBvYmoKPDwKL0YxIDIgMCBSIC9GMiAzIDAgUgo+PgplbmRvYmoKMiAwIG9iago8PAovQmFzZUZvbnQgL0hlbHZldGljYSAvRW5jb2RpbmcgL1dpbkFuc2lFbmNvZGluZyAvTmFtZSAvRjEgL1N1YnR5cGUgL1R5cGUxIC9UeXBlIC9Gb250Cj4+CmVuZG9iagozIDAgb2JqCjw8Ci9CYXNlRm9udCAvSGVsdmV0aWNhLUJvbGQgL0VuY29kaW5nIC9XaW5BbnNpRW5jb2RpbmcgL05hbWUgL0YyIC9TdWJ0eXBlIC9UeXBlMSAvVHlwZSAvRm9udAo+PgplbmRvYmoKNCAwIG9iago8PAovQ29udGVudHMgMTIgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMTEgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjUgMCBvYmoKPDwKL0NvbnRlbnRzIDEzIDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDExIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago2IDAgb2JqCjw8Ci9Db250ZW50cyAxNCAwIFIgL01lZGlhQm94IFsgMCAwIDU5NS4yNzU2IDg0MS44ODk4IF0gL1BhcmVudCAxMSAwIFIgL1Jlc291cmNlcyA8PAovRm9udCAxIDAgUiAvUHJvY1NldCBbIC9QREYgL1RleHQgL0ltYWdlQiAvSW1hZ2VDIC9JbWFnZUkgXQo+PiAvUm90YXRlIDAgL1RyYW5zIDw8Cgo+PiAKICAvVHlwZSAvUGFnZQo+PgplbmRvYmoKNyAwIG9iago8PAovQ29udGVudHMgMTUgMCBSIC9NZWRpYUJveCBbIDAgMCA1OTUuMjc1NiA4NDEuODg5OCBdIC9QYXJlbnQgMTEgMCBSIC9SZXNvdXJjZXMgPDwKL0ZvbnQgMSAwIFIgL1Byb2NTZXQgWyAvUERGIC9UZXh0IC9JbWFnZUIgL0ltYWdlQyAvSW1hZ2VJIF0KPj4gL1JvdGF0ZSAwIC9UcmFucyA8PAoKPj4gCiAgL1R5cGUgL1BhZ2UKPj4KZW5kb2JqCjggMCBvYmoKPDwKL0NvbnRlbnRzIDE2IDAgUiAvTWVkaWFCb3ggWyAwIDAgNTk1LjI3NTYgODQxLjg4OTggXSAvUGFyZW50IDExIDAgUiAvUmVzb3VyY2VzIDw8Ci9Gb250IDEgMCBSIC9Qcm9jU2V0IFsgL1BERiAvVGV4dCAvSW1hZ2VCIC9JbWFnZUMgL0ltYWdlSSBdCj4+IC9Sb3RhdGUgMCAvVHJhbnMgPDwKCj4+IAogIC9UeXBlIC9QYWdlCj4+CmVuZG9iago5IDAgb2JqCjw8Ci9QYWdlTW9kZSAvVXNlTm9uZSAvUGFnZXMgMTEgMCBSIC9UeXBlIC9DYXRhbG9nCj4+CmVuZG9iagoxMCAwIG9iago8PAovQXV0aG9yIChhbm9ueW1vdXMpIC9DcmVhdGlvbkRhdGUgKEQ6MjAyNjEyMzAwNjU2NTIrMDAnMDAnKSAvQ3JlYXRvciAoYW5vbnltb3VzKSAvS2V5d29yZHMgKCkgL01vZERhdGUgKEQ6MjAyNjEyMzAwNjU2NTIrMDAnMDAnKSAvUHJvZHVjZXIgKFJlcG9ydExhYiBQREYgTGlicmFyeSAtIFwob3BlbnNvdXJjZVwpKSAKICAvU3ViamVjdCAodW5zcGVjaWZpZWQpIC9UaXRsZSAodW50aXRsZWQpIC9UcmFwcGVkIC9GYWxzZQo+PgplbmRvYmoKMTEgMCBvYmoKPDwKL0NvdW50IDUgL0tpZHMgWyA0IDAgUiA1IDAgUiA2IDAgUiA3IDAgUiA4IDAgUiBdIC9UeXBlIC9QYWdlcwo+PgplbmRvYmoKMTIgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjA3NAo+PgpzdHJlYW0KR2F1SE5nTVolMCY6Tkg+aSlBI1UkQylTQDA3KUkyZEByJC1eRmY7VDlwQWI+MCs2T2Y3SmxgdTtCZVAlW04hRDFaVHRmUFtXc2lmX2pSOGsiUVQsTXEhW3JtYG5pPCIyYTdRcEoxVmgxXl1OM0s9OClVUDl1MmZYLjlJYWQ3IWM2QD1iPiI6cFtsSVQiO2wrUCZJOUkkWU5YUCxjOmZZb0NKMmhkQ1xIayE9JDhDMC1oY3I1ZylcaTdlX3M/bjJaJ10xaVwuYGJxYDZEU3JWZmNpTzJJcSJtXnFsMExLMlM3Z1EqZTpZbmotRUtnSHJBVkBQIzNxYV9cMWEtTiRrP2kiJjZtQCshOm1IUkw/REk5THVMZEBQZDYoTEY1PkNIT2FDLFJxMkNwc1pEU05TaGwxN3ApKkRrOGwtRUFdN1ckaVMsLGExU2RBJTdBO1FhJE1oX1tDNlFfWFZKSGhZNi8/ZCZ0TWdTIWdsOl1RVGAnciY0dD4zYXAnLHMxZ2wyL1lMLEVnP0I4VldkZktUNlpdJVZATjY+cmZscW8lX1NsLFNzOnNtdW5FYCRRXkdOJ3AwOE8nVyRwO0dQPWF0WlFXMFRpajVuPGQpZmw6UCNBK19yXHRXODlxdUBeTlhzQ0JyKSwsaFAsLV8uQUswbk4nVXRBUDwuQGklckVAJytuU25VJm0nJTZRRXA2NCFVOVgpNk0xKGQmUVJkWGQ/a2wvOiJtckI5K2FVOFk2Vk4/dFR0IlhoRnJtRTE3TCxjKCYyIkUvVkA0YTpjVV9LMSNjXDUqO11EO2I6JW1gZV4xIkFKVk9tLkFgOCQsLFJHRDI2Yk0mSlc6PShQP0xUdFojW3NfLFU8dUohR2lscS9gKjlyUlJYQ09XNEFfPlVDTCJbbXViXlZsK1tiMzJ0P207I2YlZGEiKmlfO21sRSREXE4yMmVoSkVkWW1KOlFcaUtxam5gUU4iPSIkdG1iTltwIUo8T0g+W1hqW3U+cU9jb1tVbVJNTlAqamNULUc7MkVjWWY2NWBuKSJhQi5wLjk4c2AxPj0+STssO0k0cnNSOSw4S0A4VG1WTVs4WG1kVV1UI0t0RCddSEFzL1dhTT08WzBZTGJULmBpNjxFZjYrIzp0XkE8Zjo4ZzM9ZXI8IjxIXC9fY0klL1IuPmJaPTQuTjpIYWVIKypFQidUIjU5TVVYP3RUdCJPaXMzb0sxWkduaygkaFJqXVIyNSFiN05laFRRVz5qYyMlTGIlLEo6KjVGIVgsRmpsNlheaG9VZVJsUC43QFUzOSpOK3JdVDA9KC0uQjtZTzwvQWhoM2UpTi0/LipDODpBIjgnaSc6LDxOZlMvOVsjZGJUS00qJl5uM2ZkXSRyMF1fMGclb3FrK0koMjZtPVVjOklPcWEhbEIqIWE6MDsjQGE6aG5ncDkrPTNxI2plb3RcOkxHS11Cc2xARjlaKiZAbjhzLUsuLCYwY2gtbiFFQl5bOytAbUVkTUtQXkE+KDtmdXJOLGZoPEpYa1gqYWJUaz8iK3M0bzc2NHM2XFhsIkdcKkFRb1taJTAmYlVFOCM4X0poKFwnLFJYbDhfL2NSMlk3SUZCQjBlQDBYPSxnXXAtJmo1M15xXlZKR15caGA7NEJzXS4sU21xc28vO1xtQi1tXD9PUktLbFdjSmkoXTFbREFoK0xgSUMlXkJNIyxnZFcjWkJRWTFtLXJaSSI1SjxUbD9tKlFuc1twanExSTw9bT5TI0A7LS06cDNMITxsYkJINV5UM2YldExgPmMwQG1lXjZYS09qQV1cIWshLUtccTpKVk01R2UrKyQ3JVtlUENUK0oqT2w5NV1hNXBpI0QpUF9pNlFfbzBdYkI2U1BdKUtaT24jLE09L2VLRGAmJ1pbWyFWISRDQlJuJm9Wa243MjhZbl9zUls3RTptQ2QvYWk4NT51WVZfaiNgKV49O2tqXVtRdWNaS0VtTko6WlgzSkVScz1LPV5DWVxkbWQxKFdJSTM8MXM3YmEuNT5dbDo9XU03ZUAtaCMzYkl0Yz1yOD45V0RSYVtaZF8pYzhxcklLXV5UIlZ1TEtpXUFSZCVcYDE5WGQtQS4lWE9xOmJcSihKUGtIJjxhPGYsMDdiLXEpS0hmKEo+Om0jcVVDTC1OWFZQTTddY25fPlpsI3ItaSF0V0FdUy9rbmhESl8oSSRkaVRkW0xdQkI+bilvRHBNbm0xN2c4YCZvXVQ0NnJISmBxQFRmImM4NE9DTFNOLXNWI0xcbSkkLkIjXFBMR1ErO0osLD46ZCRsMVgnOi0rIjJRQzsjalFoakk5PzUlMVZYMl5dJyZNVTRaai8vYTxYP0VMYGtkOyE0XFMsIkpOJnBGcUInRTBHUWwlak4yUiE8PFNHZihkN0txaFtnbWxLdVRYLyopaHAlVUFpIlE/bSlyKV0mJmNkKk5HNSIyYj8uR0JeWT10bWkxV1MySExILDxkcV1MUVFOVDwtcExZWGJBa2VxSTxqQV5ubXAiOz05YiQtZkRPS2xaXzcpUGJzcGZTPGZKJyNIOzEwSkUxUnEnNFIuamcpc0BZRWc/VWJdblhBdHBmVWMyPWJSN3NaQCY2cTxdV2ZHM081LFoiXTRVZllwMyQ+SEZGVFpXWlc2VUByQUFAXUteS0I6SD8zS0VfbClYZ29OSlk9JE1NWk9AMzpkRXFxMW88KE9ONlBRMjxIIl4zVnRCQ2ZyVmFVP0U0UFYwRSNxRzFXRkZqREY4Ll5QPXVuViN+PmVuZHN0cmVhbQplbmRvYmoKMTMgMCBvYmoKPDwKL0ZpbHRlciBbIC9BU0NJSTg1RGVjb2RlIC9GbGF0ZURlY29kZSBdIC9MZW5ndGggMjY1Mgo+PgpzdHJlYW0KR2F1MTE5NWlsWidTWjtRLnIjQHJSQXNLWy0qTF9YJE51U280LEc+JS1MJElNKj4mLXBEVjtiNVduXClZRDUzNF9uZW9LRz9GVDRMMmMycCQrI1d0RXBFW1s5MnJebjQ4Z2s2MCsrdUQvJk47cTJtci4mP2RLY1A0Qkc8amVzNFchYFRVW3UpXUdsOyYiTl4zWzVYMGUhUl9FWDduNTIlZGAjcnJoYCtNJCxwOmBhVExpM2dra3ElOiRjZmFfPEkvLiUmciU7bSRwaHNiOiYrLV1fPklMa2xoKFNfIkVyMnVOSio5Szwqcy0rKylKYlQuJVkoa1xyNlVjZSNZUThrMkxrWWpwLjplL2Y5PyFaVCM+S3RUKStlaydnNUZvREltKSNPNy9bJGNmMjJvRnRfaGloN2FTP3FsK3VVOkwvSDxwTkNOVlNTN1pacjYjVUQuXm5AY04sPzNfJjs9LDVbIU84WkNrPkY5VVxIXltYJTNJWV4pTWArTj44P2RJLylcbkEqWSozPGNHcEUzMTtyRT4oazoyMXEmaXBDV0NXWChxXC1zbSJROTY4RXFwRiVTWVBjQkQ+Y0FlRGk3LkJFUjFQNzRYMGw3NXFga25QO0xjSyNBXTcxPDY7XC9acVZsJTJnWS9mYW9ZRmEzVCh1TFNfaCFicGNkKkc0Pi1BPCZFNWgxZE9eJztCL0IjQTQ4Wi0+NGNEK2UoQ0k5YSo3TDEtc1NYZSQ/cmVcNUQ6aCs6OmVrVWlEPDU6WjgnLXVAaTRKOihKY2tFa2M/Y01qZSssI1A6ZS1qcUtjWDdlNT0vUEZrZ0tYQ2ZTcVZsVV89YGxMRVRdMklmL15WXjspLls5NDAlVG0lT000YDlxOldNZ004VmFnaVNYMlE3Yl5STG89YXBHaF5KNmM8cTVxXToxVmckJTRzKWcrPFY/LzVRPVltQGdLcllhVjAiXi0+SjlBa28kNCw3Z1NXJF5YJU0uMy4qMmZOT2c1UEs8MEV0KVBLV0UrUmBgX29bYCwjakZNVFgqM2g6ZCw4PC5qMS5aSUpXTWMnazwoXV5SPj9xSkojaUQvOTVsLS04Vk4vUlQjaD0jJyhCPCpfSTZDOj1ycT1qOTNYRj4vL25vJHNsX3BEa2U6PD40ZlJFVW1cQz8/MEckWS9XR2xnVU8ic0QxXFBTYiFkQHEjSiRxWVJDQGFtNCVuVko3aFwiVUF0IXFRWDlEVHVKWiRzam8wLTU2QDhrVipkYWg6bUlKYGZMP2UtOF5zKiElRDdCYk9hRzRLcjBEJy1DWG1hMW9KaEhpNCspUklHalA2SURzWE8zU1FTNFNdNUliTW9mOz8xJVgiP2JyMzVwOiM9UUE6ZEdqWk8rXUhTYmJhYFxIYz9BQk5VVyxpTGE7XXBrNU1sPihvLltkcUFXPVYwLlJdcDQvUEYyR1YpXSUoY15CNU50NFswPjpGKEElUUtgY3ItP2RtO1FsWTwpIkFBTkpKOHFSKUB1Wm8nZG5bOTQvXlVSXjIjOSxWdGsnQjJ0aWBJM2UpVmVlNmdfKTppXWhAPDc2RWlMUihcXltyZGhmWCgzbEhEO3FxJ0tKYDxFRVZRUlpIImQ/O2JvV2opcT9OITEmckJDbVo4Mlc0WDdETWdELlhWUmw+WV1pXz1SUFhcR2tBSFY5NnEyT25cQmNxMUlKIm5bRl5eYTVrZlZ0KzoiajA1OVg0KVUoUUpOKDhNPXRWN1Z0LzhyaWFDPlYuMkE4bDMlP1NvTV8sKSZsX1ptQyE+V1ZVaUFrJzdoLEAwXmohJ1VsazhVQ0wlLkxYMUw0YGlkRFxLKEhuO1AqamhxJWxiOUlcUDtcb0EuPnAkYy5BbGNcUklIY0MxdE1KPU9tLmI6LEMxMidsXEZkM2NuO1QvS09ga11QPEJndTZwaC4/bHAzUE9mbTdiOFVGR11CNHRSXWouUFg2bWxDRy4xOz1ZY2ZVMGtWbmxNYFZbXkxAMVJPYEs8O25JJCFRK0krNCdvVVs2PTkxYThPWXU7QzFvJnJZQl41cEFXRzRpYVg/UmdcKVxcJidzRT5JKThxPltXYGgmaihpNG9aKj1NVVE3IjNDQ1pVcWdSQ0V1PUtASCw4Wks+dTpBR0Z0T1dGRTdpVU1AJCdXKiVOa1BXYFcrJTVvajNHV2ljcV5zRi1wQiIjMnQra2RyOCxibyxEUTNOZzkvTSE6MnBfbmI8T2U9TTE6QTkvXEQ2L0ZAYT4xSTZcIVgjRGlUbnBaWzg7S0VfVWpNMzkhQ2pWKUxSOjxYTXBYKCciXD90TSxXI1dDQyQ9SFA7XG5DIzFsc1pdMFRbR2U7Oi1GYWUsck41PmdhcjxdTmwwMCk/VShGW0FVSW5NYFI+I0ElPVtkZnM7QTVPSUIjUy9PKVhSYFVwUzAuV0RfbGwnZ2YwcGJVOkxUYT9cZiEoNDQwSUQwUShwQDFVYDJPbmNbTzUvLV1XUExyPylLXjlqTjxRJlMwSFJkIlhtWG8+WEtGc0lGXjppQzlXYExHMUw6KTcnNHEwNllrSENMVExUPEBRLS9xMjtHS3A8UjA1WFRqNSc2Jy81ckxOY1ErcT5HbFBsJ3VoMEQyWFcvOWwkOyo0JzpMUUA9TXBdOEFBczUmJFksMENeY0d1RyJfPSRiUEdVKFRRXm9FblNbU0AoZVgvJXRRQTI8KDItV0tuN2FtMz1dIW1aI1VaamcvR085KzoobkVpcmtOTUhmNTVwVF9TXC1TLG9MIitDcyhwJFErRlguYkhHJlM7VXNdZjdmPFI8KDcmSkJEKE5cdEUuTGgrZzRfbSMqJ2VMWFslPGFKVERsKG5IPmJGcTovVCUwQi1rTVhKLjYiMSVLVjslN0hqJEIuXU1ZTlNGdCpxVnM3WlYyPiQlSW08I1YiUyosKGEqIjdZYmhBQmUqK04yXnBRNy8lKVw5VjtFUioraic9IkpYPjtHOV9tJVRAM2c3cmlHQEEyX15DIVxFJ0pqSCN0ZTg9YkAlaDFRTzBOSU8yMERuNkVRMVZKVVQ0MG9SX2RndEotYCEtQi1ta3RFITpFUCFYOCxjSUVvRFFBdWAhWGQuXT1gXElDZ2gwLz1EMCw2cUdVbyRgQGp1VjREOlNpYWRPQ1IhOjI+ZFcxQm88JUI/ZzpxVDkobEhmWmcmQEYtNCk/TDZvSSFUNlBJP10ybColXnQiV1M9ZlcyX19yczZtLUJtVTo7ZU41WGU0Y1hwYU9GO09raSsnSDRQJHV0S1ZTOlQ1VlJsclhWX1ZVMktMNiQlR0VUXC9lWz0jLTRsNT0zNjlUbm5HKnUsX0pzJjckTTBEOFk2ZFVvJGcsUTdcbCc7QmNFdC9qU2xhdWhMI25FRS5FNz9ZVWIlOi9xSjFUVytDO1lJajVKWGVBR1hzWWVVOG5DaXVkKyNxNUhISTc9NSYpSihLTmVIZnVGPWopWmtrJiYlYHBycG1QbmQuV09bbjE3byJPLWpHZ0Q7USRmW2ReVzVCQikub09YaC1MTTBKdCJyQVZSX34+ZW5kc3RyZWFtCmVuZG9iagoxNCAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCAyNTQyCj4+CnN0cmVhbQpHYXUwRjlsb0MoJlxbWTpeYktpPihuZ0RJb11GJkhqUFlvXFA6SG1ANy4mP2lpT0VMMEZ1ZDwkJT9mTk0waVtNdTBcV05ZaTxlTFoxcUpPITJjPCElNTtpQj1Ia1BIIVBQRVZhUFlgS28/QTEvIiZQckU8SXNxL2k4S1dtbFUvRE8zcmoyX0k1cmlyXHIqZkA4JjBUSCohO3V0bkMzbT1OX0ZJVVsmOywzZ00qRisubEJlc1YvSDEkcTA+Ny5gbWVjLnA/Mmw9RUlNPlJickI8ITVMXFBdSWYnLiE/cFtRR3MuKSdLLlkzdS5WYC5uP0hNVFFqNl1ZZSskKl4/X1AtIjYzImcrRksoPzRaJmtoIj5PWVY9KilaR0szPipzLyVQKD42aCVralxXR0dYViUyanFGKkxnJWQxUEFyTT9YLmNjOVhXZVZRblpgO2ZhWSVFMSJeLGNNYzRIIiFQS0ZDST1DUiRUJUAnXTVoIStLViNuPVIiZDs9PGZHWEdsP28mPzcxSDdKSmBDZl51U2JPPG4kWjJmblt1QGwlci45bl1tTDQzUCxZdCMrUSVoWkEzRVkuZmFLPW5qL0tpXGZsYE5JUGV0VC4oYDVFTUlYWWxFPEhpdWZITENkJW48NGZiYGFeaFoiR2lLQks5L1VxQic/T0EoJCY/UTl1ZHJWdWU5I05QSi9GbEo0R2ZXV0U/QUg9RmxoUXJDXnMpKj5WQFomMlE2N1pCUnVVYEM9SmomIT87QXFcbDVCaSZRN1tLRVNUO0IkdXVgaVInOmlRUTU7Rj87KHBcWj5YNDJyN0UjW0FtVmxLV3VeNkxSIyhBMyxLLWw9OCgjYUpmTTVQOl0rcD9vWi9nY0hlSlZMajBXK2YsR2NJPVwhLiQ4Kz4vZmdCS1BeY3FnS21bLkwyJyJuPG5kR151aCRiI3FPTUYpX1wjIkNTamNtRCYtckZNYS1Wc1dCJSlyXVNuRiQqSXElSWhzPFtJRE1ycV9TQmZrMWJaXzkoWEw+aCVebEBnU1dTKiY4MFU5ZmUvWiUxdFU8ZzxUSEhOPUVPbT1pNj9KPj1iJVpbaVNhLjwqJXJfNV5VOTNXZ1xWUztEbyJHYG0uVWBfbCJzIS5hXWYwVGpvZ0tzL1BsTWdOa18yV0BeTlRYKjo7JkNmQTtiT2tMO0JELHEpSmpqbFZkVWBIMXRLZ2pGYFUjOmNFPihXQ29vWiJgaEhoWUphXGgjO0o8aCs8N1Akcyc1KUwuUUQuV1IyPCdWXDgzPDxhbm1QV09la3NrNkZTU3M0Ok1KJ3NTJDUzaUM5TitrJXJVNG84LXQ7UWZkUkVKYXVEX1YoPDEnOEMqXEdGRFhkbGthY2VQVCNJVmYvQD9OTUtGNiVRLj0wcmhca1ElIyo0QE0jTkBNRVlgPG06R1VuXDQ9ZlZHNS8sKThkMllyJlZEXV1pPnBmSztoQCRDKnFMZ04lLiZpTlQmQykzLEpuJDk/SGpoKEpJckIvYFs7SkhHNyMoXlpxcSptalpNa2MnL0BKYiIuN0ZPW1RvQlVDaS9ZcjBHSVIwWS5GK1RIKztRRHQ2RjxPanNHQV8oV1pdWms1Nk5uN1daKTowRUtGbExZalpaIjQjPlIyUz0qRGgyLlpEJS5cW11tKD9UJzdVcChURC0oXVpQVCowbWBzLSttOyxEPihgbWlVTWhGbWApZicxSS9YYWdCUjBnKjlZMFRnJFw8cCZCUlZTdDNXJ2RGMF5ObUdjPmw/SnROO0ltWDhuSDNAZjIicy1IOjAnKUJzLWoyWUlpdVtDWEcjYW8tI1IrUVVCWWRqOCMmL2hCSCIpMShgdDZtbWtzWE11Zk5LK1s4WTYvZnNOYipjVVBFPSI3NiM0dC9KKDskLC5qUiM8c1ZeLzhUXkdgV14wMV91Ri5BUzY6ck4rb1wlL1NfMXRZJDUmcjxiIyIkI1woSydVT2oxcSZjPHA6IXJoXUonKkQkI2JhbkVPWCxhUkgpJTFjTEE5dStQViVyRzFKcypYX1FxSF5mPGluL0lmPiNHVyRqMTxiWUteNWRtXihHQzEsJSglMTFKN2hgK25kPCcjIlQqJGx1LzhVc0lbS2ttR3BuWTonOTRAUWo/W2JfcUZiVT0+RlkxakA4dDlFKyJeSz5JJzIjcUpAc0F0Ilc9QVFsXWxncXB1TjZbXzVUQmMsWlhldHQnUHI+PkxbOyMhaiNSJEtISyg+UjIyXDJDX3JncGJzZkg3NVAiWEojNjtxWCVfRjgwKnBAUkJbc2JPaCw5WmgwNTxeZ2NvJUZOInBJPVAnVWxgXGNQPTYnZj81aGVwQGM9b2lAImNebltuY2ZxMmhjMHJDZFFuQUIqUTRqN2ltZmskVCpoIjI9cC9GL3NII2stTVxiRGU8ISZaNCpxPHJrXDUxcFs3IkZrbihHOj85bFUwcytsaDtFTTpNUUApa1AtaF5MMSxkV0cxYmE7XElaPGtzYVwkazk4PyZRP1tAIVZZaF5PNnVpI24zNlooKGRjWyw1PlQ6cFVJOTlPUSwwdEg5KnFeVjEjTS1xaGFqXVo7QlMyM0hvLGBmOWM+NnIpZWttclJUVFs6cSZNKV1GLzBJbl4+cCprOmFNblgkdGU5YyRzSUJsPlFAV11OTCx1SClocTNtP1RJLFMpPFVyVHJWRUgwIi9sS2g8KzFibTRsO1xyK3RGQDxLTE1GZlo0NDJNcChJMTxrOW84aipOPWUpVCZNKlMhOG5bUVtjJz44QixOMzQsU11xMShvZShaUmdcXm45PktTWmBZJF02NWcnO2ZFPHNRNjJQKylwPkA7Yz0sImBnN2kzKVZXJzwlXzxPPjEsayluRyMlVjRZX3IuTyM6LDYpYTlSQ2ZyWGwsMVlcJU5malFKPlVaMkw+aFw5YipGWUYvM1hRdWM6WHNORnJQIURTTGlJRlpdV0c/ZDhnMUpgWiFPPlJBT0pxTiEobXIydT5ULm5LQD1FJTddazdVdT40alpGUUc3SV5fQyc9aDZTRmgqbz5iY0tnTy4/QF5JMGJUalslKjY/NEdxJih1azFqPGw7MmJOQ0hpZHMpIVZbTGVPSEZnJ09HMmVJTj1MYlZWK2koK0NScTEsJ20tTjpNNF80cyo9JWdYN2xsXDx1aSpBcGVwIV0rOGUzXURscEJHPzFFP2ZQNlBgSyI0Zjw+bz0rMC8jPkFeJE5FPTxbJV5DPzo9T0RONFslMGJqcEZLcCRXODhYNiYvQ2JOIU9nLCpgJ1kiOV8kKzU6LmxZPkotcGdnJ19UZStLR2FxNzFvazZydEphOSlTWUNNR0siLnImIkNFV2QoWiNVSCJjVls5JHIpLyohck8nQ0lUZE0sZTM7YC8iP29eOiJYOn4+ZW5kc3RyZWFtCmVuZG9iagoxNSAwIG9iago8PAovRmlsdGVyIFsgL0FTQ0lJODVEZWNvZGUgL0ZsYXRlRGVjb2RlIF0gL0xlbmd0aCA4ODkKPj4Kc3RyZWFtCkdhdTEtaGJNb1snWlRUZU1LPzxPak1oL2Q+O2pLdUQ6NWZSIlxlNT9WUSMzMl5yNSFSOilpSSRRcS5ya1dSPUIpRjZxZkltbDIvaW5BRileRVgtUU9fbCdbVDBTK1RcUWx1XDA6VW5RbjphUXBQKF9BJF9Lc3VrNzlzQi5vRjRPJi81ZEVBJ29Gbyk/SSlzUGZPO11AP1siPFoxKyRMWFkuVypZR2pWRTw3W15FTV01IWpdK3E+IkgyPl87QkVPPE86KzZDTiVyKDlVdDJBKnBfbyg6RnVOcExsNHFxMWsmXEI3MS8icCMpLE9dST1oUCstaEpKX1NQJ0IuJy9DWVRyPVY9Z1hcVnUqKGxPZVpzcyxtbVBrKy1xUEMoakpIcSxvI15rOmNYcFxlX1FFWi9pMSgnYnImMjZPdCg9cVllNWw0NjdLU0BeNWVkVCg4OCY0JCtESi85LDg7MEgqIVUmZzpqbXAsOj51UCJEYG1zNFRCZDtMU0BvYiQnWzlrQy02byNnbDVdaGFna1dsaVBXaFchPjlraFJjNyNOSmsqamM0OUxmLSJKall0SidpMFd0dFFrO2cpbWA6M1EyMERFKz1kVzJLO0RWM1wmdVg1Zy4qNnVYaiNXLldGJk5IJk9WIjlUW09BL1VOUyMjS1I8SS11YVxMa1Nmb101Qyo2QW06NCMxXVVWYVk2TCdzXCRHIVtwY05JQXEsPyxZIjRHYVk2UFMrU3RNLUczS29IcTMuTD9WYm5tQWoiXjVOR2NWdUEpXGcvL0JOJkNoW0ZuTi4+cz8sOTRHPDdXWTZLNy5kXVkiNk0/Wl5LOl5pYz9BJXRtW0I4NENCWS1dK2BcdW5jP2U+ZEs2OXI/R1tETVtVQSUjOjZFJTJbZGRhRGErUWxKW3E4JVVOJVRMO1IwSlNhTiRCWXJoJ3RoJ3BAbSpAV0g6QSVZYi80ckdJa3FJSURSTDEoL2wkOVoqbFQ0KiYwKllhQXJQNHNaPihpPldTVTAvbj9OZVBENkg0VWlSKztrTixFJG5vZGMkZCw0YiJWRT0rR2FhT0xWISs8Q1xxTipgZyFBX1NgPFw1KGxnRl08NTUwTFdMKC4qLSxtLWJgYWEuWSRtayM/VW1zcHFMLEJUS05SWlc/SytsZEQ8IUBFYzg9VyZpKFc6bTJKJXAnTE5yfj5lbmRzdHJlYW0KZW5kb2JqCjE2IDAgb2JqCjw8Ci9GaWx0ZXIgWyAvQVNDSUk4NURlY29kZSAvRmxhdGVEZWNvZGUgXSAvTGVuZ3RoIDc1NQo+PgpzdHJlYW0KR2F0bTpfMmQ1JyZBQFpNRik0b1hSXiduUUh0Ql9RVHJoOlo4M0xWJUNnOTwqUCpEdHJoZi9dQyMuPi1uIVszT1ReWlYiRG8qZHQwKzcrSEM+Q151J21scXFmSjg+WmMmT0grLlQhREs1bF1gWV1LWWU7aDdSQSNFJC5MVzdtWUNpVHFdaypGSjYyOGs5ZWc9Njs0PHBmWjdXXzdiYz1gWFMoOS9NbjI1LGc+P0InUmFGNkRKRSZkKmNAKEk7cTswaXNSYFo8UkdlU0FqImglWi0uTko1Z1paMSNKLkhcVUczV2VHaS5HPXI8RD9GVTgpbTJTNSklWSIsSVlnLU1cYD1BPmFlKWpLZi9mSiI/OSlCI0ErWihYbj5hUUAmIW9IMlVdI0RYZTVWI0JZbV4oYUc4RTFsZiZmLy1QOEgsVzxLcl5MLjBhbTwmVHUpYT1xXV5CZWJMTVVWT19OZWc5YyJqSkhRSi02I2dHVWtOQ1M4JTRScjNuUiIwdC9LW14xUVgiQUQ/QUwhMkJOWFEjaWAhaFhzQVFNczlIQFxNU2YvR1FcYXFUUkUtcSs2bHIpWyU0VlZwNHNEO0Y6Nz1TblMmLGE+TSlXQ0MwLCFcRk51MlswMmFrZV9UKkpWWltRM1pxJTdjdD1wK2ArRzx1KTIxMS5HJSRjLCdLQHFqclQiYkVpUkM7cHMzb2giZHBGQFQyaDNtOmhyYVQ7b18zLG1JJDE8Ni5AOl02MUpCOzg4UFthLDFsZD9yJGUlP007QzM1TVUuSWBbKSonXmZNXCEzJD5gOSgpQyZBNGAsaFwkcDhFLz1UQjE2WWhIblNgP0BCaD1hTm9kaz5daGdjPFVwJixFSTRWI1MxYUc3P2tFXG5TWSxGUkljYXU+b2siZVJha2ZvX3I/QkprTSxvYVZLXylqbitIdUpkI09CVVBSLEMiNicuYksjISlJZCU4ciEyNWRoWWswailxWjJsNTtvWjswLFdaYGxuO2gmIS5Gfj5lbmRzdHJlYW0KZW5kb2JqCnhyZWYKMCAxNwowMDAwMDAwMDAwIDY1NTM1IGYgCjAwMDAwMDAwNjEgMDAwMDAgbiAKMDAwMDAwMDEwMiAwMDAwMCBuIAowMDAwMDAwMjA5IDAwMDAwIG4gCjAwMDAwMDAzMjEgMDAwMDAgbiAKMDAwMDAwMDUyNiAwMDAwMCBuIAowMDAwMDAwNzMxIDAwMDAwIG4gCjAwMDAwMDA5MzYgMDAwMDAgbiAKMDAwMDAwMTE0MSAwMDAwMCBuIAowMDAwMDAxMzQ2IDAwMDAwIG4gCjAwMDAwMDE0MTUgMDAwMDAgbiAKMDAwMDAwMTY3NyAwMDAwMCBuIAowMDAwMDAxNzYxIDAwMDAwIG4gCjAwMDAwMDM5MjcgMDAwMDAgbiAKMDAwMDAwNjY3MSAwMDAwMCBuIAowMDAwMDA5MzA1IDAwMDAwIG4gCjAwMDAwMTAyODUgMDAwMDAgbiAKdHJhaWxlcgo8PAovSUQgCls8ZTE0MWRlMGU5Y2Y2MGVjNzFkMGQxZDg5YmM4OTI5M2E+PGUxNDFkZTBlOWNmNjBlYzcxZDBkMWQ4OWJjODkyOTNhPl0KJSBSZXBvcnRMYWIgZ2VuZXJhdGVkIFBERiBkb2N1bWVudCAtLSBkaWdlc3QgKG9wZW5zb3VyY2UpCgovSW5mbyAxMCAwIFIKL1Jvb3QgOSAwIFIKL1NpemUgMTcKPj4Kc3RhcnR4cmVmCjExMTMxCiUlRU9GCg==">⬇ Saari PDF download karo</a>
+<p id="msg" role="status"></p>
+<script>
+if(window.claude){const l=document.getElementById('dl'),p=claude.use('downloads');
+l.onclick=async e=>{e.preventDefault();const m=document.getElementById('msg');try{const d=await p;
+const u=Uint8Array.from(atob(l.href.split(',')[1]),c=>c.charCodeAt(0));
+await d.save({filename:'chart-patterns.pdf',data:new Blob([u],{type:'application/pdf'})});m.textContent='';}
+catch(x){m.textContent='Download nahi ho paya.';}};}
+</script>
+<h2 id="contact">संपर्क करें</h2>
+<p>हमारा phone और WhatsApp number जल्द यहाँ आएगा।</p>
+<a class="btn" style="background:#e62117;color:#fff;box-shadow:none" href="https://youtube.com/@tilak_gamer_64" target="_blank" rel="noopener">▶ Mera YouTube channel</a>
+<footer>© 2026 Infinity Web</footer>
+</main>
+<dialog id="win" aria-labelledby="wt"><button id="x">← वापस</button><h2 id="wt"></h2><div id="wb"></div></dialog>
+<script>
+const w=document.getElementById('win');
+document.querySelectorAll('details').forEach(d=>{
+  const s=d.querySelector('summary');
+  s.addEventListener('click',e=>{
+    e.preventDefault();
+    document.getElementById('wt').textContent=s.textContent;
+    document.getElementById('wb').replaceChildren(...[...d.children].filter(c=>c!==s).map(c=>c.cloneNode(true)));
+    w.showModal();w.scrollTop=0;
+  });
+});
+document.getElementById('x').onclick=()=>w.close();
+</script>
+</body>
+</html>
